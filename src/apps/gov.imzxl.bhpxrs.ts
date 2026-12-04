@@ -19,5 +19,19 @@ export default defineGkdApp({
         },
       ],
     },
+    {
+      key: 1,
+      name: '功能类-系统公告',
+      fastQuery: true,
+      matchTime: 10000,
+      resetMatch: 'app',
+      rules: [
+        {
+          activityIds: 'com.views.match.MainActivity',
+          matches: '@View[desc="确认"][clickable=true][visibleToUser=true]',
+          snapshotUrls: 'https://i.gkd.li/i/35885227',
+        },
+      ],
+    },
   ],
 });
