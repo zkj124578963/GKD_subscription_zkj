@@ -8,7 +8,7 @@ export default defineGkdApp({
       key: 0,
       name: '全屏广告-弹窗关闭',
       fastQuery: true,
-      matchTime: 10000,
+      matchTime: 20000,
       resetMatch: 'app',
       rules: [
         {
