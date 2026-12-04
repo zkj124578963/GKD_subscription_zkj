@@ -5,6 +5,23 @@ export default defineGkdApp({
   name: '微博',
   groups: [
     {
+      key: 7,
+      name: '开屏广告-启动跳过',
+      fastQuery: true,
+      matchTime: 10000,
+      actionMaximum: 1,
+      resetMatch: 'app',
+      priorityTime: 10000,
+      rules: [
+        {
+          key: 0,
+          action: 'clickCenter',
+          matches: '@TextView[text="跳过"][visibleToUser=true]',
+          snapshotUrls: 'https://i.gkd.li/i/1796391883343',
+        },
+      ],
+    },
+    {
       key: 8,
       name: '全屏广告-弹窗广告',
       fastQuery: true,
