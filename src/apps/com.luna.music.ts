@@ -29,6 +29,7 @@ export default defineGkdApp({
           snapshotUrls: [
             'https://i.gkd.li/i/15087528',
             'https://i.gkd.li/i/15148298', // 避免误触
+            'https://i.gkd.li/i/35885604',
           ],
         },
       ],
