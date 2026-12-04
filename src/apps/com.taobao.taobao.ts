@@ -42,6 +42,7 @@ export default defineGkdApp({
             'https://i.gkd.li/i/12648746',
             'https://i.gkd.li/i/14060521',
             'https://i.gkd.li/i/14905372',
+            'https://i.gkd.li/i/35883765',
           ],
         },
         {
