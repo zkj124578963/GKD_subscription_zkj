@@ -114,30 +114,6 @@ export default defineGkdApp({
       ],
     },
     {
-      key: 13,
-      name: '功能类-签到弹窗自动签到并关闭',
-      fastQuery: true,
-      actionMaximum: 2,
-      resetMatch: 'activity',
-      rules: [
-        {
-          actionDelay: 500,
-          actionCd: 1500,
-          activityIds: 'com.ss.android.ugc.aweme.main.MainActivity',
-          matches: '@[vid="dialog_container"]',
-          position: {
-            left: 'width * 0.5',
-            top: 'height * 0.8625',
-          },
-          action: 'clickCenter',
-          snapshotUrls: [
-            'https://i.gkd.li/i/35913495',
-            'https://i.gkd.li/i/35913524',
-          ],
-        },
-      ],
-    },
-    {
       key: 15,
       name: '功能类-直播间悬浮窗引导弹窗',
       fastQuery: true,
