@@ -1,3 +1,12 @@
+/**
+ * 已验证死路（自绘容器，GKD 覆盖不了，勿重复尝试）：
+ * - 宝箱弹窗「开心收下」「我知道了」：整体挂在 MeasureOnceRelativeLayout2（vid=root_view），
+ *   childCount=0，按钮无 id/vid/text/desc、clickable=false，属自绘空壳；
+ * - 点 × 无可点 ImageView；标题/主按钮字符搜索读不到；root_view+坐标点击被自绘层拦截；back 无效。
+ * - 判断顺序：快照先看 clickable、id/vid/text/desc、bounds，确认自绘空壳就直接搁置；
+ *   纯结构选择器（index+宽高区间）锚点脆弱，换分辨率/机型易失配，不能当稳定规则。
+ * - 仅当后续版本换成原生控件、能读到按钮 id/desc 或稳定文本，再考虑写规则。
+ */
 import { defineGkdApp } from '@gkd-kit/define';
 
 export default defineGkdApp({
