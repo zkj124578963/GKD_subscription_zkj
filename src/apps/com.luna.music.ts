@@ -1,3 +1,11 @@
+/**
+ * 已验证死路（自绘/层叠容器，GKD 覆盖不了，勿重复尝试）：
+ * - VIP/试听弹窗（"开会员完整畅听千万曲库"、"再看1个享1天VIP"）：右上角 × 点不透，
+ *   标题/主按钮字符搜索读不到，无可点 ImageView；借套餐按钮文字（第1天VIP、+30分钟）真机前台也查不到；
+ *   back 返回键无效。
+ * - 判断顺序：快照先看 clickable、id/vid/text/desc、bounds，确认自绘空壳就直接搁置；
+ *   仅当后续版本换成原生控件、能读到按钮 id/desc 或稳定文本，再考虑写规则。
+ */
 import { defineGkdApp } from '@gkd-kit/define';
 
 export default defineGkdApp({
