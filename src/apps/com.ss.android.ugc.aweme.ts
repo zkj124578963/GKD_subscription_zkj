@@ -1,3 +1,9 @@
+/**
+ * 已下架（误触，勿用通用 desc="关闭" 重做）：
+ * - 主页推荐卡片关闭：`[desc="关闭"][clickable=true][visibleToUser=true]` 区分不开话题/短剧卡片
+ *   和主播推荐卡片，会把主播推荐卡片也自动关掉，导致用户点"更多"无法手动屏蔽主播（主版、极速版均复现）。
+ * - 重做前提：拿到两类卡片的可读文案，用文案做兄弟锚点把关闭按钮钉到目标卡片上。
+ */
 import { defineGkdApp } from '@gkd-kit/define';
 
 export default defineGkdApp({
@@ -421,18 +427,6 @@ export default defineGkdApp({
             'https://i.gkd.li/i/25122077',
             'https://i.gkd.li/i/25122095',
           ],
-        },
-      ],
-    },
-    {
-      key: 16,
-      name: '分段广告-主页推荐卡片关闭',
-      fastQuery: true,
-      activityIds: '.main.MainActivity',
-      rules: [
-        {
-          matches: '[desc="关闭"][clickable=true][visibleToUser=true]',
-          snapshotUrls: 'https://i.gkd.li/i/35915350',
         },
       ],
     },
