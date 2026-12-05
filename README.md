@@ -30,7 +30,7 @@
 https://raw.githubusercontent.com/zkj124578963/GKD_subscription_zkj/main/dist/zkj_gkd.json5
 ```
 
-- 当前版本: v413
+- 当前版本: v414
 
 - 当前订阅文件已适配 888 个应用，共有 2080 应用规则组，3 全局规则组
 
@@ -58,7 +58,7 @@ https://raw.githubusercontent.com/zkj124578963/GKD_subscription_zkj/main/dist/zk
 
 ## 感谢以下开发者的贡献
 
-![img](https://contrib.rocks/image?repo=zkj124578963/GKD_subscription_zkj&_v=413)
+![img](https://contrib.rocks/image?repo=zkj124578963/GKD_subscription_zkj&_v=414)
 
 ## Star History
 
