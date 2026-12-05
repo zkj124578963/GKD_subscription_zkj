@@ -24,6 +24,3 @@ yarn.lock
 
 # 本地工具数据
 .MyOllamaEnhancer/
-
-# 本地排障笔记，不入库
-notes/
