@@ -356,5 +356,21 @@ export default defineGkdApp({
         },
       ],
     },
+    {
+      key: 12,
+      name: '分段广告-超话推荐弹窗',
+      desc: '点击关闭',
+      fastQuery: true,
+      matchTime: 10000,
+      resetMatch: 'app',
+      rules: [
+        {
+          activityIds: '.MainTabActivity',
+          matches:
+            '@ImageView[id="com.sina.weibo:id/iv_close"][clickable=true][visibleToUser=true]',
+          snapshotUrls: 'https://i.gkd.li/i/35912114',
+        },
+      ],
+    },
   ],
 });
