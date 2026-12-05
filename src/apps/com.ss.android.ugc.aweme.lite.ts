@@ -137,5 +137,17 @@ export default defineGkdApp({
         },
       ],
     },
+    {
+      key: 15,
+      name: '功能类-直播间悬浮窗引导弹窗',
+      fastQuery: true,
+      activityIds: 'com.ss.android.ugc.aweme.live.LivePlayActivity',
+      rules: [
+        {
+          matches: '[text="暂不使用"][clickable=true][visibleToUser=true]',
+          snapshotUrls: 'https://i.gkd.li/i/35915025',
+        },
+      ],
+    },
   ],
 });
