@@ -104,5 +104,24 @@ export default defineGkdApp({
         },
       ],
     },
+    {
+      key: 13,
+      name: '功能类-签到弹窗立即签到',
+      fastQuery: true,
+      actionMaximum: 2,
+      resetMatch: 'activity',
+      rules: [
+        {
+          actionDelay: 500,
+          activityIds: 'com.ss.android.ugc.aweme.main.MainActivity',
+          matches: '@[vid="dialog_container"]',
+          position: {
+            left: 'width * 0.5',
+            top: 'height * 0.8625',
+          },
+          snapshotUrls: 'https://i.gkd.li/i/35913495',
+        },
+      ],
+    },
   ],
 });
