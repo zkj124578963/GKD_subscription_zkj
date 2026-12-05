@@ -149,5 +149,17 @@ export default defineGkdApp({
         },
       ],
     },
+    {
+      key: 16,
+      name: '分段广告-主页推荐卡片关闭',
+      fastQuery: true,
+      activityIds: 'com.ss.android.ugc.aweme.main.MainActivity',
+      rules: [
+        {
+          matches: '[desc="关闭"][clickable=true][visibleToUser=true]',
+          snapshotUrls: 'https://i.gkd.li/i/35915222',
+        },
+      ],
+    },
   ],
 });
