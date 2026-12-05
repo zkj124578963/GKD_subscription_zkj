@@ -20,7 +20,7 @@ export default defineGkdSubscription({
   name: '酷酷的小张同学的GKD订阅',
   version: 0,
   author: '酷酷的小张同学',
-  checkUpdateUrl: './AIsouler_gkd.version.json5',
+  checkUpdateUrl: './zkj_gkd.version.json5',
   supportUri:
     'https://github.com/zkj124578963/GKD_subscription_zkj/issues/new/choose',
   categories,

@@ -27,7 +27,7 @@
 - GitHub源
 
 ```txt
-https://raw.githubusercontent.com/zkj124578963/GKD_subscription_zkj/main/dist/AIsouler_gkd.json5
+https://raw.githubusercontent.com/zkj124578963/GKD_subscription_zkj/main/dist/zkj_gkd.json5
 ```
 
 - 当前版本: v--VERSION--

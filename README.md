@@ -27,7 +27,7 @@
 - GitHub源
 
 ```txt
-https://raw.githubusercontent.com/zkj124578963/GKD_subscription_zkj/main/dist/AIsouler_gkd.json5
+https://raw.githubusercontent.com/zkj124578963/GKD_subscription_zkj/main/dist/zkj_gkd.json5
 ```
 
 - 当前版本: v412
@@ -58,7 +58,7 @@ https://raw.githubusercontent.com/zkj124578963/GKD_subscription_zkj/main/dist/AI
 
 ## 感谢以下开发者的贡献
 
-![img](https://contrib.rocks/image?repo=zkj124578963/GKD_subscription_zkj&_v=412)
+![img](https://contrib.rocks/image?repo=zkj124578963/GKD_subscription_zkj&_v=0)
 
 ## Star History
 
