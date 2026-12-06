@@ -11,6 +11,25 @@
  * - 主页推荐卡片关闭：`[desc="关闭"][clickable=true][visibleToUser=true]` 区分不开话题/短剧卡片
  *   和主播推荐卡片，会把主播推荐卡片也自动关掉，导致用户点"更多"无法手动屏蔽主播。
  * - 重做前提：拿到两类卡片的可读文案，用文案做兄弟锚点把关闭按钮钉到目标卡片上。
+ *
+ * 待验证 TODO（未入库规则；下次在 MainActivity 遇到「你可能喜欢这些直播」推荐浮窗时再实操）：
+ * - 场景：推荐流整组直播推荐列表，右上角 × 关闭整组；快照 https://i.gkd.li/i/35935464
+ * - 节点：View:close（id=com.ss.android.ugc.aweme.lite:id/close，vid=close，clickable=true，
+ *   visibleToUser=true，72×72，childCount=0 空壳 View）；标题 TextView text="你可能喜欢这些直播"，
+ *   二者同在 MeasureOnceRelativeLayout2:mdl 容器。
+ * - 已试结论：标题 +n 同级锚定（+1/+2/+3）快照查询不到，标题与 close 非同一父级紧邻序列；
+ *   裸 id [id="...close"][clickable=true] 快照命中 1 节点；最简版（去 activityIds、去条件、matchRoot）
+ *   真机仍未触发。
+ * - 候选方案（待真机验证，未启用）：
+ *   matches: '[text*="你可能喜欢这些直播"] + [vid="close"]'
+ *   action: 'clickCenter', actionMaximum: 1, resetMatch: 'activity',
+ *   matchTime: 10000, forcedTime: 10000
+ * - 下次验证顺序：
+ *   1. 先在手机 GKD 本地订阅确认规则组在列表、开关已开、贴对「应用规则」入口；
+ *   2. 看真机点击记录有无该规则条目；
+ *   3. 规则已加载仍不触发，考虑改点 close 下层 ImageView（ImageView:f= / kd5），空壳 View 可能只是热区；
+ *   4. 真机实时设备页查 [id="...close"] 确认节点真机可读；若 + 紧邻兄弟仍失配，再试后代/父级锚定。
+ * - 注意：id/close 与朋友推荐弹窗(key8)复用；最终规则需文案锚定，避免误触话题/短剧/单个主播卡片。
  */
 import { defineGkdApp } from '@gkd-kit/define';
 
